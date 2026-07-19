@@ -31,7 +31,7 @@ Authentication:
 JWT-based authentication
 🛠 Setup & Installation
 # Clone the repository
-git clone https://github.com/NandiniReddy9/OnlineExaminationPortal
+git clone https://github.com/Talari Likhitha/OnlineExaminationPortal
 cd onlineexaminationportal
 
 # Create a virtual environment & activate it
